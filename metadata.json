@@ -1,0 +1,7 @@
+{
+  "name": "Reading Roofing Co",
+  "description": "Professional roofing services in Reading, UK. Specializing in domestic roofing, flat roofs, repairs, and guttering.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

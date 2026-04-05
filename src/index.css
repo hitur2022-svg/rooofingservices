@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  
+  /* Soothing, Warm Professional Palette */
+  --color-brand-primary: #334155; /* Slate 700 - warmer and softer */
+  --color-brand-secondary: #475569; /* Slate 600 */
+  --color-brand-accent-orange: #ea580c; /* Orange 600 - vibrant but warm */
+  --color-brand-accent-blue: #94a3b8; /* Slate 400 - very muted blue */
+  --color-brand-accent-teal: #0f766e; /* Teal 700 */
+  --color-brand-bone: #fafaf9; /* Stone 50 - very soft warm white */
+  
+  --shadow-soft: 0 10px 40px -10px rgba(0, 0, 0, 0.03);
+  --shadow-strong: 0 25px 60px -15px rgba(51, 65, 85, 0.06);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  body {
+    @apply font-sans text-brand-primary bg-brand-bone selection:bg-brand-accent-orange/20;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-6 sm:px-10 lg:px-12;
+  }
+  
+  .btn-primary {
+    @apply bg-brand-primary hover:bg-brand-secondary text-white px-10 py-4 rounded-full font-display font-semibold text-base transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-brand-bone text-brand-primary border border-slate-200 px-10 py-4 rounded-full font-display font-semibold text-base transition-all shadow-sm hover:shadow-md active:scale-95;
+  }
+  
+  .technical-label {
+    @apply text-[12px] font-sans font-bold uppercase tracking-[0.1em] text-brand-accent-orange opacity-80;
+  }
+
+  .accent-gradient-1 {
+    @apply bg-gradient-to-br from-brand-accent-orange to-brand-accent-blue;
+  }
+}
